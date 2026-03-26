@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Construction Company — Name Review</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#fff;color:#1a1a2e;-webkit-font-smoothing:antialiased}
+.wrap{max-width:640px;margin:0 auto;padding:0 16px 60px}
+.header{text-align:center;padding:40px 20px 20px}
+.tag{font-size:12px;color:#c9a96e;text-transform:uppercase;letter-spacing:3px;font-weight:600;margin-bottom:8px}
+.title{font-size:28px;font-weight:700;font-family:Georgia,serif;line-height:1.3;margin-bottom:16px}
+.intro{background:#f5f0eb;border-radius:12px;padding:24px 28px;margin-bottom:28px}
+.intro h3{font-size:14px;font-family:Georgia,serif;margin-bottom:10px}
+.intro p{font-size:14px;color:#3a3a3a;line-height:1.75;margin-bottom:14px}
+.intro p:last-child{margin-bottom:0}
+.intro .sit{font-style:italic}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:32px}
+.tab{text-align:center;padding:14px 10px;border-radius:12px;cursor:pointer;transition:all .2s;border:1px solid #d4d4d4;background:#f5f0eb}
+.tab.active{background:#1a1a2e;color:#fff;border-color:#1a1a2e}
+.tab .tn{font-size:17px;font-weight:700;font-family:Georgia,serif}
+.tab .tp{font-size:11px;margin-top:3px;opacity:.7}
+.tab .ts{font-size:11px;margin-top:2px;opacity:.5}
+.hero{background:linear-gradient(135deg,#1a1a2e 0%,#16213e 100%);border-radius:16px;padding:48px 36px 40px;margin-bottom:28px;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;opacity:.04;background:repeating-linear-gradient(45deg,transparent,transparent 35px,rgba(255,255,255,1) 35px,rgba(255,255,255,1) 36px)}
+.hero *{position:relative}
+.hero .ht{font-size:13px;color:#c9a96e;text-transform:uppercase;letter-spacing:3px;margin-bottom:12px;font-weight:500}
+.hero .hn{font-size:44px;font-weight:700;color:#fff;font-family:Georgia,serif;letter-spacing:-1px;margin-bottom:8px}
+.hero .htg{font-size:17px;color:#e8d5b7;font-style:italic;margin-bottom:6px}
+.hero .hp{font-size:15px;color:#d4d4d4;margin-top:12px}
+.hero .hp strong{color:#fff}
+.score-wrap{margin-top:20px;display:inline-block}
+.score-label{font-size:12px;color:#d4d4d4;margin-top:4px}
+.section{margin-bottom:2px;border-bottom:1px solid rgba(212,212,212,.13)}
+.section-head{display:flex;align-items:center;gap:12px;padding:16px 0;cursor:pointer;user-select:none}
+.section-head .si{font-size:20px;width:28px;text-align:center}
+.section-head .st{font-size:16px;font-weight:600;font-family:Georgia,serif;flex:1}
+.section-head .sa{font-size:18px;color:#6b7b8d;transition:transform .2s}
+.section-head .sa.open{transform:rotate(180deg)}
+.section-body{padding:0 0 16px 40px}
+.section-body p{font-size:15px;color:#3a3a3a;line-height:1.75}
+.item{display:flex;gap:10px;align-items:flex-start;padding:6px 0}
+.item .dot{font-size:14px;margin-top:2px;flex-shrink:0}
+.item .dot.g{color:#2d6a4f}
+.item .dot.w{color:#c9a96e}
+.item span{font-size:15px;color:#3a3a3a;line-height:1.65}
+.page{display:none;animation:fadeUp .5s ease}
+.page.active{display:block}
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.cta{margin-top:36px;background:linear-gradient(135deg,#1a1a2e 0%,#16213e 100%);border-radius:16px;padding:36px 32px;text-align:center}
+.cta .ct{font-size:13px;color:#c9a96e;text-transform:uppercase;letter-spacing:2px;margin-bottom:12px}
+.cta h2{font-size:22px;font-weight:700;color:#fff;font-family:Georgia,serif;line-height:1.4;margin-bottom:16px}
+.cta .cd{font-size:15px;color:#e8d5b7;line-height:1.7;max-width:480px;margin:0 auto 20px}
+.grid4{display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:left;max-width:460px;margin:0 auto}
+.grid4 .g4{padding:10px 14px;border-radius:8px;border:1px solid rgba(201,169,110,.2)}
+.grid4 .g4 .gn{font-size:14px;font-weight:600;color:#fff;font-family:Georgia,serif}
+.grid4 .g4 .gd{font-size:12px;color:#e8d5b7;margin-top:2px}
+.cta .cf{font-size:14px;color:#d4d4d4;line-height:1.7;max-width:460px;margin:20px auto 0}
+.next{margin-top:32px;background:#f5f0eb;border-radius:12px;padding:24px 28px}
+.next .nt{font-size:12px;color:#6b7b8d;text-transform:uppercase;letter-spacing:1px;margin-bottom:12px;font-weight:600}
+.next .nb{font-size:14px;color:#3a3a3a;line-height:2}
+.foot{text-align:center;margin-top:32px;font-size:12px;color:#d4d4d4}
+@media(max-width:480px){
+  .hero .hn{font-size:32px}
+  .title{font-size:24px}
+  .tabs{grid-template-columns:1fr 1fr}
+  .grid4{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="header">
+  <div class="tag">Whidbey Island General Contracting</div>
+  <div class="title">Four names. One company.<br>Thoughts?</div>
+</div>
+
+<div class="intro">
+  <h3>How we got here</h3>
+  <p>We started with one goal: find a name that's short, memorable, easy to say — and that signals quality, craft, and luxury with a Pacific Northwest feel. The kind of name that works on the side of a truck and in a luxury proposal equally well.</p>
+  <p>We evaluated over 30 name candidates across English, Italian, Finnish, Old Norse, Old French, Latin, and Japanese roots. Each was cross-referenced against every active general contractor in Washington State, national construction companies, domain availability, trademark landscape, social media handles, and SEO competitiveness.</p>
+  <p>Names that were eliminated include Salish Built (4 existing "Salish" construction companies in WA), Madrone Construction (domain and company taken in Seattle), Ridgeline (3 active Ridgeline construction companies in WA), Driftwood, Blacktail, Kerf (all taken), and Dovetail (major Seattle builder since 1991). We also evaluated Cultus Bay, Strait &amp; True, Firn, Arvo, Korvo, and several others.</p>
+  <p>These four survived everything. Each has zero construction conflicts in Washington State and a clear path to domain, trademark, and social handle ownership.</p>
+  <p class="sit">It doesn't have to be one of these four — if something else hits you, we'll vet it the same way. Take your time, sit with them, say them out loud, picture them on a truck and a proposal. There's no rush on this one.</p>
+</div>
+
+<div class="tabs" id="tabs"></div>
+<div id="pages"></div>
+
+<div class="cta">
+  <div class="ct">The real question</div>
+  <h2>Which name do you see on the side of your truck?</h2>
+  <div class="cd">All four are vetted and ready to go. Each brings something different to the table:</div>
+  <div class="grid4">
+    <div class="g4"><div class="gn">Tenon Built</div><div class="gd">Deep craft knowledge</div></div>
+    <div class="g4"><div class="gn">Hemlock &amp; Hammer</div><div class="gd">PNW roots + builder grit</div></div>
+    <div class="g4"><div class="gn">Scribe</div><div class="gd">Precision and mastery</div></div>
+    <div class="g4"><div class="gn">Trovare</div><div class="gd">Luxury discovery</div></div>
+  </div>
+  <div class="cf">For an island business built on word-of-mouth, serving Clinton to Coupeville — which one feels right to you?</div>
+</div>
+
+<div class="next">
+  <div class="nt">Once we pick a name</div>
+  <div class="nb">Purchase domain → Register with WA Secretary of State → File trademark (USPTO Class 37) → Secure social handles → Entity structure analysis (LLC vs S-Corp) → Logo and brand identity development</div>
+</div>
+
+<div class="foot">Prepared by The Odigo Group — March 2026</div>
+</div>
+
+<script>
+var DATA=[
+{id:"tenon",name:"Tenon Built",pron:"TEN-un BILT",tagline:"Crafted from the joint up.",score:9.5,hero:"The name that speaks construction.",sections:[
+{t:"What is a tenon?",i:"🪵",c:"A tenon is the projecting piece of wood that fits precisely into a mortise to form a joint — one of the oldest and most respected techniques in woodworking and timber construction. Done right, a tenon joint holds without nails, without screws — just precision and craft."},
+{t:"7,000 years of history",i:"📜",c:"Ancient Egyptian furniture. Japanese temples built without a single nail. European cathedrals. Pioneer-era Pacific Northwest timber-frame barns that still stand today. The mortise-and-tenon joint has been the backbone of quality construction across every culture and era. The word comes from Old French 'tenir' — to hold. It literally means 'the piece that holds everything together.'"},
+{t:"Why this name works for us",i:"✓",items:["Every tradesperson knows what a tenon is — instant credibility","Fits Whidbey's maker culture — the island values how things are made","\"Built\" is grounded and confident — we deliver, period","Two words, four syllables — easy to say, spell, and remember","Works in conversation: \"We're using Tenon Built\" — clean and repeatable","Scales beyond the island into the broader PNW market","Zero pronunciation barrier — everyone gets it immediately"]},
+{t:"How it fits Whidbey Island",i:"🏝️",c:"This name was made for the island. South Whidbey has a deep appreciation for craft — from Langley's art galleries to the old farmhouses in Clinton. Island homeowners chose to live here because they value authenticity over flash. Tenon Built speaks that language. It tells people: we understand construction at the deepest level, and we finish what we start. In a word-of-mouth market, this name flows naturally in the conversations that drive every referral."},
+{t:"Market clear?",i:"🔍",items:["Zero construction company conflicts in Washington State","Zero residential construction conflicts nationally","tenonbuilt.com domain — likely available","@tenonbuilt social handles — likely available","Strong local SEO — \"Tenon Built Whidbey Island\" would rank fast with zero competition"]},
+{t:"What to consider",i:"⚠️",items:["Some clients won't know the word — but that's a conversation starter, not a barrier","Doesn't sound 'luxury' the way a French or Italian name would — but PNW luxury is about quality and authenticity, not sounding fancy","The bare word 'Tenon' is used by unrelated companies (medical, tech, travel) — but 'Tenon Built' is completely unique"]}
+]},
+{id:"hemlock",name:"Hemlock & Hammer",pron:"HEM-lok and HAM-er",tagline:"Island built. Island proud.",score:9,hero:"The name that owns the Pacific Northwest.",sections:[
+{t:"What's in the name?",i:"🌲",c:"Western Hemlock is Washington's official state tree — abundant on Whidbey Island and throughout the Pacific Northwest. It's one of the most important timber species in the region, prized for its strength and workability. Paired with 'Hammer' — the most fundamental tool of the builder — you get a name that connects the raw material to the craft. Nature meets work. PNW meets construction."},
+{t:"A PNW icon",i:"📜",c:"Western Hemlock (Tsuga heterophylla) has been central to Pacific Northwest life for centuries. Indigenous peoples used it for tools, dyes, and medicine. It became the backbone of the PNW timber industry. It was designated Washington's state tree in 1947. The tree thrives in the moist, temperate climate of the Puget Sound — exactly where we build. 'Hammer' needs no history lesson. It's the first tool every builder picks up and the last one they set down."},
+{t:"Why this name works for us",i:"✓",items:["Alliterative — H&H sticks in your memory instantly","Western Hemlock = WA state tree — deeply rooted PNW identity","Hammer = universal symbol of building and craft","Zero construction company conflicts in Washington State","Unique nationally — no construction company uses this combination anywhere","The ampersand (&) gives it a classic, established feel — like a firm that's been here for decades","Works on a truck, a business card, a yard sign, and in conversation equally well"]},
+{t:"How it fits Whidbey Island",i:"🏝️",c:"This name doesn't just fit the island — it grew here. Hemlock trees line every road from Clinton to Coupeville. The combination of a native tree and a builder's tool captures exactly what we are: island people who build things with their hands. It's unpretentious, confident, and immediately identifiable as Pacific Northwest. When someone at the Bayview farmers market says 'we used Hemlock & Hammer for our remodel,' nobody has to ask what that is. They get it."},
+{t:"Market clear?",i:"🔍",items:["Zero construction conflicts in Washington State — verified","'Hemlock Construction' exists only in Connecticut (civil/bridge work, not residential, not PNW)","hemlockandhammer.com — likely available, no results found","@hemlockandhammer social handles — likely available","SEO: 'hemlock construction' returns lumber material results, not competitors — clean search landscape"]},
+{t:"What to consider",i:"⚠️",items:["Longer name — four words including 'and' — but the alliteration makes it feel shorter than it is","Could feel slightly casual for ultra-high-end luxury — but brand execution (clean logo, polished website, premium proposals) elevates it. Think of JADE Craftsman Builders — warm name, premium execution.","The word 'hemlock' has a secondary association with the poisonous plant (Socrates) — but in the PNW, hemlock means the tree, full stop. Context does the work."]}
+]},
+{id:"scribe",name:"Scribe",pron:"SKRYB",tagline:"Precision, written in wood.",score:8.5,hero:"The name that signals precision.",sections:[
+{t:"What does scribe mean in construction?",i:"📐",c:"In finish carpentry and construction, to 'scribe' means to fit one surface precisely against another irregular surface — transferring the exact contour of a wall, floor, or existing structure onto a new piece so it fits perfectly. Scribing is what separates a master finish carpenter from everyone else. It's the technique that makes a cabinet look like it grew out of the wall, that makes trim work disappear into corners. It's invisible precision — you never see it, but you always feel it."},
+{t:"The oldest craft technique",i:"📜",c:"The word 'scribe' comes from the Latin 'scribere' — to write or to mark. In ancient construction, scribing tools were used to transfer measurements and mark cutting lines on stone and timber. The technique predates modern measuring tools — it was how builders achieved precision before rulers, levels, and lasers. In the PNW, log cabin builders use scribing to fit logs together so tightly that no chinking is needed. It's a living tradition in Pacific Northwest construction."},
+{t:"Why this name works for us",i:"✓",items:["One word, one syllable, five letters — maximum impact, minimum space","Signals precision and mastery to anyone in the trades","To clients, it sounds sophisticated and intentional — like a brand that pays attention to details others miss","Works standalone or as 'Scribe Built,' 'Scribe Co.,' 'Scribe Construction'","The double meaning (writing/marking + construction technique) adds depth — our work tells a story","Unique in the construction space — no WA contractors use this name"]},
+{t:"How it fits Whidbey Island",i:"🏝️",c:"Whidbey has a literary and artistic soul — Langley has been called 'the village by the sea' and the island is home to writers, artists, and craftspeople. A name like Scribe bridges the creative and the practical. It says: we approach building the way a writer approaches a sentence — every line matters, every joint is intentional. For an island audience that values thoughtfulness and precision over volume, Scribe communicates exactly the right thing."},
+{t:"Market clear?",i:"🔍",items:["Zero construction company conflicts in Washington State","'Scribe' is used by a few companies in other industries (wine, software, media) — but nothing in construction or building in the PNW","scribebuilt.com, scribeco.com, scribeconstruction.com — need verification but landscape appears open","@scribebuilt social handles — likely available","SEO will need specificity ('Scribe construction Whidbey') since 'scribe' returns writing/media results generically"]},
+{t:"What to consider",i:"⚠️",items:["Most people associate 'scribe' with writing, not construction — the construction meaning needs to be taught","One-syllable names can feel abrupt without a modifier — 'Scribe Built' or 'Scribe Co.' adds warmth","SEO for the bare word 'scribe' will compete with software and media companies — need to own 'Scribe + construction' terms","Doesn't have an inherent PNW or island connection — it's a universal craft term, not a regional one"]}
+]},
+{id:"trovare",name:"Trovare",pron:"tro-VAR-ay",tagline:"Discover what home can be.",score:8.5,hero:"The name that speaks luxury.",sections:[
+{t:"What does Trovare mean?",i:"🇮🇹",c:"Trovare is Italian for 'to find' or 'to discover.' It's the root of the English word 'trouvaille' — a lucky find, something valuable discovered by chance. It implies that your home isn't just built — it's discovered through collaboration, craft, and vision."},
+{t:"From troubadours to today",i:"📜",c:"The word traces back through Old French to the Latin 'tropare' (to compose, to invent) and the Greek 'tropos' (turn, manner, style). Medieval troubadours — the poet-musicians of southern France — took their name from the same root. They were artists who 'found' songs. The connection between trovare and creative discovery runs centuries deep. Using it for a construction company reframes building as a creative act."},
+{t:"Why this name works for us",i:"✓",items:["Completely unique — zero companies in any industry in the US use this name","Strongest possible trademark protection — foreign words are inherently distinctive","The brand story writes itself: every home is a discovery","Sounds premium without trying — Italian origin carries natural elegance","Domain landscape is wide open across all variants","Same naming strategy as Odigo (Eddie's parent company) — a foreign word you make your own"]},
+{t:"How it fits Whidbey Island",i:"🏝️",c:"Here's the honest assessment. Trovare is a beautiful name with flawless marketability — but Whidbey isn't Milan. The island runs on word-of-mouth, and the name needs to flow naturally in conversation. 'We hired Trovare for our kitchen remodel' requires the listener to ask 'what's that?' before they can process the recommendation. On Mercer Island or Bellevue, that intrigue is an asset. On Whidbey, where trust is built through familiarity, it could create friction in the referral chain. That said — if the brand execution is strong, the name becomes a feature, not a bug. People remember unusual names once they connect with the story."},
+{t:"Market clear?",i:"🔍",items:["Zero conflicts — anywhere, in any industry, nationally","This is the cleanest name in the entire evaluation","trovare.com — needs verification but variants are all open","@trovare social handles — likely available (uncommon English word)","Dominant SEO — any search for 'Trovare construction' returns only you"]},
+{t:"What to consider",i:"⚠️",items:["Pronunciation barrier — 'tro-VAR-ay' is not intuitive for English speakers","Could feel disconnected from the island's unpretentious culture without strong brand execution","No inherent construction association — the name doesn't say what you do until you learn the story","Italian luxury positioning may over-index on 'premium' and under-index on 'approachable'"]}
+]}
+];
+
+var current="tenon";
+
+function render(){
+  var tabsEl=document.getElementById("tabs");
+  var pagesEl=document.getElementById("pages");
+  tabsEl.innerHTML="";
+  pagesEl.innerHTML="";
+
+  DATA.forEach(function(d){
+    var t=document.createElement("div");
+    t.className="tab"+(current===d.id?" active":"");
+    t.innerHTML='<div class="tn">'+d.name+'</div><div class="tp">'+d.pron+'</div><div class="ts">'+d.score+'/10</div>';
+    t.onclick=function(){current=d.id;render()};
+    tabsEl.appendChild(t);
+
+    var pg=document.createElement("div");
+    pg.className="page"+(current===d.id?" active":"");
+
+    var r=(64-8)/2,c=2*Math.PI*r,off=c*(1-d.score/10);
+    pg.innerHTML='<div class="hero"><div class="ht">'+d.hero+'</div><div class="hn">'+d.name+'</div><div class="htg">"'+d.tagline+'"</div><div class="hp">Pronounced: <strong>'+d.pron+'</strong></div><div class="score-wrap"><svg width="64" height="64"><circle cx="32" cy="32" r="'+r+'" fill="none" stroke="#d4d4d4" stroke-width="3" opacity="0.3"/><circle cx="32" cy="32" r="'+r+'" fill="none" stroke="#c9a96e" stroke-width="3" stroke-dasharray="'+c+'" stroke-dashoffset="'+off+'" stroke-linecap="round" transform="rotate(-90 32 32)"/><text x="32" y="33" text-anchor="middle" dominant-baseline="central" style="font-size:15px;font-weight:600;fill:#1a1a2e;font-family:Georgia,serif">'+d.score+'</text></svg></div><div class="score-label">Overall score</div></div>';
+
+    d.sections.forEach(function(s,si){
+      var sid="s_"+d.id+"_"+si;
+      var sec=document.createElement("div");
+      sec.className="section";
+
+      var head=document.createElement("div");
+      head.className="section-head";
+      head.innerHTML='<span class="si">'+s.i+'</span><span class="st">'+s.t+'</span><span class="sa open" id="arr_'+sid+'">▾</span>';
+
+      var body=document.createElement("div");
+      body.className="section-body";
+      body.id="body_"+sid;
+
+      if(s.c){
+        body.innerHTML='<p>'+s.c+'</p>';
+      }
+      if(s.items){
+        var html="";
+        s.items.forEach(function(item){
+          var cls=s.i==="⚠️"?"w":"g";
+          var sym=s.i==="⚠️"?"△":"●";
+          html+='<div class="item"><span class="dot '+cls+'">'+sym+'</span><span>'+item+'</span></div>';
+        });
+        body.innerHTML=html;
+      }
+
+      head.onclick=function(){
+        var b=document.getElementById("body_"+sid);
+        var a=document.getElementById("arr_"+sid);
+        if(b.style.display==="none"){b.style.display="block";a.className="sa open";}
+        else{b.style.display="none";a.className="sa";}
+      };
+
+      sec.appendChild(head);
+      sec.appendChild(body);
+      pg.appendChild(sec);
+    });
+
+    pagesEl.appendChild(pg);
+  });
+}
+
+render();
+</script>
+</body>
+</html>
